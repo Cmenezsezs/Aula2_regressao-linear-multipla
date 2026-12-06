@@ -67,7 +67,7 @@ pip install -r requirements.txt
 Execute o código:
 
 ```bash
-python regressao_linear.py
+python regressao_linear_multipla.py
 ```
 
 ## 7. Autor
