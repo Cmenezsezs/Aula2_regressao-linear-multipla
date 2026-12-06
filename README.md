@@ -72,4 +72,4 @@ python regressao_linear.py
 
 ## 7. Autor
 
-Projeto desenvolvido como parte dos estudos de Machine Learning com Python.
+Projeto desenvolvido como parte das aulas de Machine Learning com Python, ministradas pelo autor.
