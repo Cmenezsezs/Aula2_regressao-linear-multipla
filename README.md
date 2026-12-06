@@ -4,7 +4,7 @@
 
 Este projeto implementa um modelo de Regressão Linear Múltipla utilizando Python e bibliotecas de Machine Learning.
 
-O objetivo é estimar o preço de imóveis com base em três variáveis explicativas:
+O objetivo é exemplificar ou uso de um modelo de regressão múltipla e, com isso, estimar o preço de imóveis com base em três variáveis explicativas:
 
 - Área do imóvel;
 - Quantidade de quartos;
