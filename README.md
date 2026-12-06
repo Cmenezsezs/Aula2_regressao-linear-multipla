@@ -72,4 +72,8 @@ python regressao_linear.py
 
 ## 7. Autor
 
-Projeto desenvolvido como parte das aulas de Machine Learning com Python, ministradas pelo autor.
+Projeto desenvolvido como parte das aulas de Machine Learning com Python, ministradas pelo autor, Clemerson Menezes[LinkedIn](https://www.linkedin.com/in/clemersonmenezes/)
+
+## Licença
+
+Este projeto está sob a licença [MIT](LICENSE).
