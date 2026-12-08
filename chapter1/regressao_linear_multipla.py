@@ -1,5 +1,5 @@
-import pandas as pd
 import numpy as np
+import pandas as pd
 
 # Gerar dados Sintéticos
 rng= np.random.default_rng(42)
@@ -36,10 +36,9 @@ dados = pd.DataFrame(
 
 # Criar modelos preditovo
 
-from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
-
-from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.model_selection import train_test_split
 
 # Separar variáveis independentes e dependentes
 X = dados[["area", "quarto", "distancia_centro"]]
@@ -71,7 +70,11 @@ print("MAE:", mean_absolute_error(y_test, y_pred))
 print("R²:", r2_score(y_test, y_pred))
 
 # Visualização dos resultados
+import os
+
+os.makedirs("images", exist_ok=True)
 import matplotlib.pyplot as plt
+
 plt.scatter(y_test, y_pred)
 plt.xlabel("Valores Reais")
 plt.ylabel("Valores Preditos")
